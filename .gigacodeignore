@@ -1,0 +1,36 @@
+# Служебные директории IDE и Obsidian
+.obsidian/
+.vscode/
+.idea/
+.trash/
+
+# Системные папки самого расширения и Git
+.git/
+.gigacode/
+.qwen/
+
+# Зависимости и сборка (если в code/ лежат сервисы)
+node_modules/
+venv/
+.venv/
+__pycache__/
+target/
+build/
+dist/
+*.pyc
+
+# Тяжелые lock-файлы и бинарники (экономят тысячи токенов)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+poetry.lock
+go.sum
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.zip
+*.log
+
+# Сгенерированные отчеты прогонов тестов
+doc/feature/*/tests/report.md
